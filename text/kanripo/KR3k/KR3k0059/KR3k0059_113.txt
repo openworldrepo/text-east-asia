@@ -1,0 +1,13 @@
+# -*- mode: mandoku-view; -*-
+#+TITLE: 御定佩文韻府
+#+DATE: 2015-08-24 23:35:28.607461
+#+PROPERTY: ID KR3k0059
+#+PROPERTY: BASEEDITION WYG
+#+PROPERTY: JUAN 卷十三之三目録
+<pb:KR3k0059_WYG_113-1a>¶
+　欽定四庫全書¶
+御定佩文韻府巻十三之三目録¶
+　　上平聲　　十三元韻三¶
+　言　軒　藩　魂　渾　褌　温　孫¶
+<pb:KR3k0059_WYG_113-1b>¶
+　¶

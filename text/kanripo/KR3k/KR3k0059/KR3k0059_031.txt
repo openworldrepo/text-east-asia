@@ -1,0 +1,15 @@
+# -*- mode: mandoku-view; -*-
+#+TITLE: 御定佩文韻府
+#+DATE: 2015-08-24 23:35:26.004841
+#+PROPERTY: ID KR3k0059
+#+PROPERTY: BASEEDITION WYG
+#+PROPERTY: JUAN 卷四之七目録
+<pb:KR3k0059_WYG_031-1a>¶
+　欽定四庫全書¶
+御定佩文韻府卷四之七¶
+　　上平聲　　　四支韻七¶
+　麾　墀　彌　慈　遺　肌　脂　雌　披　嬉　尸¶
+　貍　炊　湄　籬　兹　差　疲　茨　卑　辤　虧¶
+　蕤　陲　騎¶
+<pb:KR3k0059_WYG_031-1b>¶
+　¶

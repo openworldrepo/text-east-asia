@@ -1,0 +1,5 @@
+# -*- mode: mandoku-view; -*-
+#+TITLE: 春秋毛氏傳
+#+DATE: 2015-08-24 22:17:02.206899
+#+PROPERTY: ID KR1e0102
+#+PROPERTY: BASEEDITION WYG    

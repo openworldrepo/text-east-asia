@@ -1,0 +1,14 @@
+# -*- mode: mandoku-view; -*-
+#+TITLE: 御定佩文韻府
+#+DATE: 2015-08-24 23:35:28.546627
+#+PROPERTY: ID KR3k0059
+#+PROPERTY: BASEEDITION WYG
+#+PROPERTY: JUAN 卷十三之二目録
+<pb:KR3k0059_WYG_111-1a>¶
+　欽定四庫全書¶
+御定佩文韻府卷十三之二目録¶
+　　上平聲　　　十三元韻二¶
+　轅　垣　煩　繁　蕃　樊　翻　旛　暄　萱　喧¶
+　寃¶
+<pb:KR3k0059_WYG_111-1b>¶
+　¶

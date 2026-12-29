@@ -1,0 +1,101 @@
+# -*- mode: mandoku-view; -*-
+#+TITLE: 補後漢書年表
+#+DATE: 2015-08-24 22:19:53.002794
+#+PROPERTY: ID KR2a0010
+#+PROPERTY: BASEEDITION WYG    
+#+PROPERTY: JUAN 卷十上
+<pb:KR2a0010_WYG_010-1a>¶
+欽定四庫全書¶
+　補後漢書年表卷十上　　　宋　熊方　撰¶
+　　　百　官¶
+<pb:KR2a0010_WYG_010-2a>¶
+¶
+<pb:KR2a0010_WYG_010-3a>¶
+¶
+<pb:KR2a0010_WYG_010-4a>¶
+¶
+<pb:KR2a0010_WYG_010-5a>¶
+¶
+<pb:KR2a0010_WYG_010-6a>¶
+¶
+<pb:KR2a0010_WYG_010-7a>¶
+¶
+<pb:KR2a0010_WYG_010-8a>¶
+¶
+<pb:KR2a0010_WYG_010-9a>¶
+¶
+<pb:KR2a0010_WYG_010-10a>¶
+¶
+<pb:KR2a0010_WYG_010-11a>¶
+¶
+<pb:KR2a0010_WYG_010-12a>¶
+¶
+<pb:KR2a0010_WYG_010-13a>¶
+¶
+<pb:KR2a0010_WYG_010-14a>¶
+¶
+<pb:KR2a0010_WYG_010-15a>¶
+¶
+<pb:KR2a0010_WYG_010-16a>¶
+¶
+<pb:KR2a0010_WYG_010-17a>¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　¶
+<pb:KR2a0010_WYG_010-17b>¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　補後漢書年表卷十上¶
+#+PROPERTY: JUAN 卷十下
+<pb:KR2a0010_WYG_010-18a>¶
+欽定四庫全書¶
+　補後漢書年表卷十下　　　宋　熊方　撰¶
+　　　百官¶
+<pb:KR2a0010_WYG_010-19a>¶
+¶
+<pb:KR2a0010_WYG_010-20a>¶
+¶
+<pb:KR2a0010_WYG_010-21a>¶
+¶
+<pb:KR2a0010_WYG_010-22a>¶
+¶
+<pb:KR2a0010_WYG_010-23a>¶
+¶
+<pb:KR2a0010_WYG_010-24a>¶
+¶
+<pb:KR2a0010_WYG_010-25a>¶
+¶
+<pb:KR2a0010_WYG_010-26a>¶
+¶
+<pb:KR2a0010_WYG_010-27a>¶
+¶
+<pb:KR2a0010_WYG_010-28a>¶
+¶
+<pb:KR2a0010_WYG_010-29a>¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　¶
+<pb:KR2a0010_WYG_010-29b>¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　補後漢書年表卷十下¶

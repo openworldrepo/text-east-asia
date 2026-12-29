@@ -1,0 +1,29 @@
+# -*- mode: mandoku-view; -*-
+#+TITLE: 尚書古文疏證
+#+DATE: 2015-08-24 22:03:36.259043
+#+PROPERTY: ID KR1b0048
+#+PROPERTY: BASEEDITION WYG    
+#+PROPERTY: JUAN 卷三
+<pb:KR1b0048_WYG_003-1a>¶
+欽定四庫全書¶
+　尚書古文疏證卷三　　山陽　閻若璩　撰¶
+　　第(闕/)¶
+(闕/)¶
+<pb:KR1b0048_WYG_003-2a>¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　¶
+<pb:KR1b0048_WYG_003-2b>¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　尚書古文疏證卷三¶

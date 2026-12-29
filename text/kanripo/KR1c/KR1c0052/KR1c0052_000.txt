@@ -1,0 +1,5 @@
+# -*- mode: mandoku-view; -*-
+#+TITLE: 詩札
+#+DATE: 2015-08-24 22:06:34.173884
+#+PROPERTY: ID KR1c0052
+#+PROPERTY: BASEEDITION WYG    

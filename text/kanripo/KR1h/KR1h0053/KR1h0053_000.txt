@@ -1,0 +1,8 @@
+# -*- mode: mandoku-view -*-
+#+TITLE: 日講四書解義
+#+DATE: 2018-03-30 14:14:55.573651
+#+PROPERTY: ID KR1h0053
+#+PROPERTY: BASEEDITION WYG
+#+PROPERTY: WITNESS master    
+#+PROPERTY: JUAN 0
+<pb:KR1h0053_WYG_000-1a>¶

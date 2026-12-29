@@ -1,0 +1,10 @@
+# -*- mode: mandoku-view; -*-
+#+TITLE: 宗玄集
+#+DATE: 2015-08-24 23:46:49.313495
+#+PROPERTY: ID KR4c0030
+#+PROPERTY: BASEEDITION WYG    
+#+PROPERTY: JUAN 宗玄集跋
+<pb:KR4c0030_WYG_008-1a>¶
+宗𤣥集跋¶
+吴宗𤣥集文獻通考云有十巻今本三巻收入道藏中¶
+宣城沈方鄴録以見詒世未有别本也戊申春記¶

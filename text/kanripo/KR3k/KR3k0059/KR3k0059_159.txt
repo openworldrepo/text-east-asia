@@ -1,0 +1,14 @@
+# -*- mode: mandoku-view; -*-
+#+TITLE: 御定佩文韻府
+#+DATE: 2015-08-24 23:35:30.273181
+#+PROPERTY: ID KR3k0059
+#+PROPERTY: BASEEDITION WYG
+#+PROPERTY: JUAN 卷十七之三目録
+<pb:KR3k0059_WYG_159-1a>¶
+　欽定四庫全書¶
+御定佩文韻府卷十七之三目録¶
+　　下平聲　　　二蕭韻三¶
+　譙　驕　嬌　焦　蕉　椒　燋　饒　橈　蕘　燒¶
+　遙　傜　姚　搖　謡　軺　瑶¶
+<pb:KR3k0059_WYG_159-1b>¶
+　¶

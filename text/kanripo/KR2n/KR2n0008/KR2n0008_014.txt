@@ -1,0 +1,30 @@
+# -*- mode: mandoku-view; -*-
+#+TITLE: 授經圖義例
+#+DATE: 2015-08-24 22:53:46.265692
+#+PROPERTY: ID KR2n0008
+#+PROPERTY: BASEEDITION WYG    
+#+PROPERTY: JUAN 卷十四
+<pb:KR2n0008_WYG_014-1a>¶
+欽定四庫全書¶
+　授經圖義例卷十四¶
+　　　　　　　　　　　　明　朱睦㮮　撰¶
+<pb:KR2n0008_WYG_014-2a>¶
+¶
+<pb:KR2n0008_WYG_014-3a>¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　¶
+<pb:KR2n0008_WYG_014-3b>¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　授經圖義例卷十四¶

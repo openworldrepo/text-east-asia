@@ -1,0 +1,5 @@
+# -*- mode: mandoku-view; -*-
+#+TITLE: 周易要義
+#+DATE: 2015-08-24 21:55:38.714859
+#+PROPERTY: ID KR1a0054
+#+PROPERTY: BASEEDITION SBCK

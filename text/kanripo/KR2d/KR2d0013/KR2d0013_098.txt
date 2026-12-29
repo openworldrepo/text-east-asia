@@ -1,0 +1,29 @@
+# -*- mode: mandoku-view -*-
+#+TITLE: 郝氏續後漢書
+#+DATE: 2019-03-29 20:49:58.846740
+#+PROPERTY: ID KR2d0013
+#+PROPERTY: BASEEDITION WYG
+#+PROPERTY: WITNESS master    
+#+PROPERTY: JUAN 98
+<pb:KR2d0013_WYG_098-1a>¶
+　　欽定四庫全書¶
+¶
+　　續後漢書卷八十八　　　　元　郝經　撰¶
+¶
+　　録苐六¶
+¶
+　　刑法(闕)¶
+¶
+¶
+¶
+¶
+<pb:KR2d0013_WYG_098-1b>¶
+¶
+¶
+¶
+¶
+¶
+¶
+¶
+¶
+¶

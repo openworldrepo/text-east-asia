@@ -1,0 +1,8 @@
+# -*- mode: mandoku-view -*-
+#+TITLE: 欽定音韻述微
+#+DATE: 2018-03-30 14:15:07.838707
+#+PROPERTY: ID KR1j0077
+#+PROPERTY: BASEEDITION WYG
+#+PROPERTY: WITNESS master    
+#+PROPERTY: JUAN 0
+<pb:KR1j0077_WYG_000-1a>¶

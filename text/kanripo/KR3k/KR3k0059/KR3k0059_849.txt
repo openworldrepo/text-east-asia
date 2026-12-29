@@ -1,0 +1,14 @@
+# -*- mode: mandoku-view; -*-
+#+TITLE: 御定佩文韻府
+#+DATE: 2015-08-24 23:36:03.979106
+#+PROPERTY: ID KR3k0059
+#+PROPERTY: BASEEDITION WYG
+#+PROPERTY: JUAN 卷一百一之三目録
+<pb:KR3k0059_WYG_849-1a>¶
+　欽定四庫全書¶
+御定佩文韻府卷一百一之三¶
+　　入聲　　　十二錫韻三¶
+　檄　激　寂　翟　覿　逖　糴　析　皙　溺　覓¶
+　摘　狄　荻　冪　鷁¶
+<pb:KR3k0059_WYG_849-1b>¶
+　¶

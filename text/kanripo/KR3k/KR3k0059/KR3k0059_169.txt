@@ -1,0 +1,14 @@
+# -*- mode: mandoku-view; -*-
+#+TITLE: 御定佩文韻府
+#+DATE: 2015-08-24 23:35:30.627210
+#+PROPERTY: ID KR3k0059
+#+PROPERTY: BASEEDITION WYG
+#+PROPERTY: JUAN 卷十九之一目録
+<pb:KR3k0059_WYG_169-1a>¶
+　欽定四庫全書¶
+御定佩文韻府卷十九之一目録¶
+　　下平聲　　　　四豪韻一¶
+豪　毫　操　絛　髦　刀　萄　猱　襃　桃　糟　漕　旄¶
+　&KR0129;　撓　蒿¶
+<pb:KR3k0059_WYG_169-1b>¶
+　¶

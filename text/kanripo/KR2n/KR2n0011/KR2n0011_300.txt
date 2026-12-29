@@ -1,0 +1,24 @@
+# -*- mode: mandoku-view; -*-
+#+TITLE: 經義考
+#+DATE: 2015-08-24 22:54:05.569222
+#+PROPERTY: ID KR2n0011
+#+PROPERTY: BASEEDITION WYG    
+#+PROPERTY: JUAN 卷三百
+<pb:KR2n0011_WYG_300-1a>¶
+欽定四庫全書¶
+　經義考卷三百¶
+　　　　　　　　　　翰林院檢討朱彝尊撰¶
+　　　自述(闕/)¶
+(闕/)¶
+　¶
+　¶
+　¶
+<pb:KR2n0011_WYG_300-1b>¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　經義考卷三百¶

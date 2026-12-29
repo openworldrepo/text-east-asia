@@ -1,0 +1,8 @@
+# -*- mode: mandoku-view -*-
+#+TITLE: 四書逸箋
+#+DATE: 2018-03-30 14:14:59.830775
+#+PROPERTY: ID KR1h0066
+#+PROPERTY: BASEEDITION WYG
+#+PROPERTY: WITNESS master    
+#+PROPERTY: JUAN 0
+<pb:KR1h0066_WYG_000-1a>¶

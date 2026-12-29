@@ -1,0 +1,14 @@
+# -*- mode: mandoku-view -*-
+#+TITLE: 周易述
+#+DATE: 2018-03-31 09:02:58.305515
+#+PROPERTY: ID KR1a0155
+#+PROPERTY: BASEEDITION WYG
+#+PROPERTY: WITNESS master    
+#+PROPERTY: JUAN 卷八
+<pb:KR1a0155_WYG_008-1a>¶
+欽定四庫全書¶
+周易述卷八元和惠棟撰¶
+(全卷闕)¶
+
+<pb:KR1a0155_WYG_008-1b>¶
+周易述卷八

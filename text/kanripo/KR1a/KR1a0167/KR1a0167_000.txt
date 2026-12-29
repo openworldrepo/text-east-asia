@@ -1,0 +1,5 @@
+# -*- mode: mandoku-view; -*-
+#+TITLE: 易緯通卦驗
+#+DATE: 2015-08-24 22:01:17.535378
+#+PROPERTY: ID KR1a0167
+#+PROPERTY: BASEEDITION WYG    

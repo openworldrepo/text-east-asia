@@ -1,0 +1,13 @@
+# -*- mode: mandoku-view; -*-
+#+TITLE: 御定佩文韻府
+#+DATE: 2015-08-24 23:35:27.728702
+#+PROPERTY: ID KR3k0059
+#+PROPERTY: BASEEDITION WYG
+#+PROPERTY: JUAN 卷十之三目録
+<pb:KR3k0059_WYG_087-1a>¶
+　欽定四庫全書¶
+御定佩文韻府卷十之三¶
+　　上平聲　　　十灰韻三¶
+　臺　苔　該　才　材　財　裁¶
+<pb:KR3k0059_WYG_087-1b>¶
+　¶

@@ -1,0 +1,5 @@
+# -*- mode: mandoku-view; -*-
+#+TITLE: 合訂刪補大易集義粹言
+#+DATE: 2015-08-24 21:59:35.955108
+#+PROPERTY: ID KR1a0139
+#+PROPERTY: BASEEDITION WYG    

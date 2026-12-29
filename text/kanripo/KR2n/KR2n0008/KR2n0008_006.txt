@@ -1,0 +1,30 @@
+# -*- mode: mandoku-view; -*-
+#+TITLE: 授經圖義例
+#+DATE: 2015-08-24 22:53:46.121497
+#+PROPERTY: ID KR2n0008
+#+PROPERTY: BASEEDITION WYG    
+#+PROPERTY: JUAN 卷六
+<pb:KR2n0008_WYG_006-1a>¶
+欽定四庫全書¶
+　授經圖義例卷六¶
+　　　　　　　　　　　　明　朱睦㮮　撰¶
+<pb:KR2n0008_WYG_006-2a>¶
+¶
+<pb:KR2n0008_WYG_006-3a>¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　¶
+<pb:KR2n0008_WYG_006-3b>¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　授經圖義例巻六¶

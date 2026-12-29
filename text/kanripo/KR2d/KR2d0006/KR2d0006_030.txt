@@ -1,0 +1,158 @@
+# -*- mode: mandoku-view; -*-
+#+TITLE: 通志
+#+DATE: 2015-08-24 22:28:09.995471
+#+PROPERTY: ID KR2d0006
+#+PROPERTY: BASEEDITION WYG    
+#+PROPERTY: JUAN 卷二十三
+<pb:KR2d0006_WYG_030-1a>¶
+¶
+<pb:KR2d0006_WYG_030-2a>¶
+¶
+<pb:KR2d0006_WYG_030-3a>¶
+¶
+<pb:KR2d0006_WYG_030-4a>¶
+¶
+<pb:KR2d0006_WYG_030-5a>¶
+¶
+<pb:KR2d0006_WYG_030-6a>¶
+¶
+<pb:KR2d0006_WYG_030-7a>¶
+¶
+<pb:KR2d0006_WYG_030-8a>¶
+¶
+<pb:KR2d0006_WYG_030-9a>¶
+¶
+<pb:KR2d0006_WYG_030-10a>¶
+¶
+<pb:KR2d0006_WYG_030-11a>¶
+¶
+<pb:KR2d0006_WYG_030-12a>¶
+¶
+<pb:KR2d0006_WYG_030-13a>¶
+¶
+<pb:KR2d0006_WYG_030-14a>¶
+¶
+<pb:KR2d0006_WYG_030-15a>¶
+¶
+<pb:KR2d0006_WYG_030-16a>¶
+¶
+<pb:KR2d0006_WYG_030-17a>¶
+¶
+<pb:KR2d0006_WYG_030-18a>¶
+¶
+<pb:KR2d0006_WYG_030-19a>¶
+¶
+<pb:KR2d0006_WYG_030-20a>¶
+¶
+<pb:KR2d0006_WYG_030-21a>¶
+¶
+<pb:KR2d0006_WYG_030-22a>¶
+¶
+<pb:KR2d0006_WYG_030-23a>¶
+¶
+<pb:KR2d0006_WYG_030-24a>¶
+¶
+<pb:KR2d0006_WYG_030-25a>¶
+¶
+<pb:KR2d0006_WYG_030-26a>¶
+¶
+<pb:KR2d0006_WYG_030-27a>¶
+¶
+<pb:KR2d0006_WYG_030-28a>¶
+¶
+<pb:KR2d0006_WYG_030-29a>¶
+¶
+<pb:KR2d0006_WYG_030-30a>¶
+¶
+<pb:KR2d0006_WYG_030-31a>¶
+¶
+<pb:KR2d0006_WYG_030-32a>¶
+¶
+<pb:KR2d0006_WYG_030-33a>¶
+¶
+<pb:KR2d0006_WYG_030-34a>¶
+¶
+<pb:KR2d0006_WYG_030-35a>¶
+¶
+<pb:KR2d0006_WYG_030-36a>¶
+¶
+<pb:KR2d0006_WYG_030-37a>¶
+¶
+<pb:KR2d0006_WYG_030-38a>¶
+¶
+<pb:KR2d0006_WYG_030-39a>¶
+¶
+<pb:KR2d0006_WYG_030-40a>¶
+¶
+<pb:KR2d0006_WYG_030-41a>¶
+¶
+<pb:KR2d0006_WYG_030-42a>¶
+¶
+<pb:KR2d0006_WYG_030-43a>¶
+¶
+<pb:KR2d0006_WYG_030-44a>¶
+¶
+<pb:KR2d0006_WYG_030-45a>¶
+¶
+<pb:KR2d0006_WYG_030-46a>¶
+¶
+<pb:KR2d0006_WYG_030-47a>¶
+¶
+<pb:KR2d0006_WYG_030-48a>¶
+¶
+<pb:KR2d0006_WYG_030-49a>¶
+¶
+<pb:KR2d0006_WYG_030-50a>¶
+¶
+<pb:KR2d0006_WYG_030-51a>¶
+¶
+<pb:KR2d0006_WYG_030-52a>¶
+¶
+<pb:KR2d0006_WYG_030-53a>¶
+¶
+<pb:KR2d0006_WYG_030-54a>¶
+¶
+<pb:KR2d0006_WYG_030-55a>¶
+¶
+<pb:KR2d0006_WYG_030-56a>¶
+¶
+<pb:KR2d0006_WYG_030-57a>¶
+¶
+<pb:KR2d0006_WYG_030-58a>¶
+¶
+<pb:KR2d0006_WYG_030-59a>¶
+¶
+<pb:KR2d0006_WYG_030-60a>¶
+¶
+<pb:KR2d0006_WYG_030-61a>¶
+¶
+<pb:KR2d0006_WYG_030-62a>¶
+¶
+<pb:KR2d0006_WYG_030-63a>¶
+¶
+<pb:KR2d0006_WYG_030-64a>¶
+¶
+<pb:KR2d0006_WYG_030-65a>¶
+¶
+<pb:KR2d0006_WYG_030-66a>¶
+¶
+<pb:KR2d0006_WYG_030-67a>¶
+¶
+<pb:KR2d0006_WYG_030-68a>¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　¶
+<pb:KR2d0006_WYG_030-68b>¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　¶
+　通志卷二十三¶

@@ -1,0 +1,5 @@
+# -*- mode: mandoku-view; -*-
+#+TITLE: 易翼宗
+#+DATE: 2015-08-24 22:00:22.930200
+#+PROPERTY: ID KR1a0148
+#+PROPERTY: BASEEDITION WYG    

@@ -1,0 +1,134 @@
+# -*- mode: mandoku-view -*-
+#+TITLE: 樂律全書
+#+DATE: 2018-03-24 09:40:54.255504
+#+PROPERTY: ID KR1i0009
+#+PROPERTY: BASEEDITION WYG
+#+PROPERTY: WITNESS master    
+#+PROPERTY: JUAN 39
+<pb:KR1i0009_WYG_039-1a>¶
+　　欽定四庫全書¶
+¶
+　　樂律全書卷三十八¶
+¶
+　　明　朱載堉　撰¶
+¶
+　　六代小舞譜¶
+¶
+¶
+¶
+<pb:KR1i0009_WYG_039-1b>¶
+<pb:KR1i0009_WYG_039-2a>¶
+<pb:KR1i0009_WYG_039-2b>¶
+<pb:KR1i0009_WYG_039-3a>¶
+<pb:KR1i0009_WYG_039-3b>¶
+<pb:KR1i0009_WYG_039-4a>¶
+<pb:KR1i0009_WYG_039-4b>¶
+<pb:KR1i0009_WYG_039-5a>¶
+<pb:KR1i0009_WYG_039-5b>¶
+<pb:KR1i0009_WYG_039-6a>¶
+<pb:KR1i0009_WYG_039-6b>¶
+<pb:KR1i0009_WYG_039-7a>¶
+<pb:KR1i0009_WYG_039-7b>¶
+<pb:KR1i0009_WYG_039-8a>¶
+<pb:KR1i0009_WYG_039-8b>¶
+<pb:KR1i0009_WYG_039-9a>¶
+<pb:KR1i0009_WYG_039-9b>¶
+<pb:KR1i0009_WYG_039-10a>¶
+<pb:KR1i0009_WYG_039-10b>¶
+<pb:KR1i0009_WYG_039-11a>¶
+<pb:KR1i0009_WYG_039-11b>¶
+<pb:KR1i0009_WYG_039-12a>¶
+<pb:KR1i0009_WYG_039-12b>¶
+<pb:KR1i0009_WYG_039-13a>¶
+<pb:KR1i0009_WYG_039-13b>¶
+<pb:KR1i0009_WYG_039-14a>¶
+<pb:KR1i0009_WYG_039-14b>¶
+<pb:KR1i0009_WYG_039-15a>¶
+<pb:KR1i0009_WYG_039-15b>¶
+<pb:KR1i0009_WYG_039-16a>¶
+<pb:KR1i0009_WYG_039-16b>¶
+<pb:KR1i0009_WYG_039-17a>¶
+<pb:KR1i0009_WYG_039-17b>¶
+<pb:KR1i0009_WYG_039-18a>¶
+<pb:KR1i0009_WYG_039-18b>¶
+<pb:KR1i0009_WYG_039-19a>¶
+<pb:KR1i0009_WYG_039-19b>¶
+<pb:KR1i0009_WYG_039-20a>¶
+<pb:KR1i0009_WYG_039-20b>¶
+<pb:KR1i0009_WYG_039-21a>¶
+<pb:KR1i0009_WYG_039-21b>¶
+<pb:KR1i0009_WYG_039-22a>¶
+<pb:KR1i0009_WYG_039-22b>¶
+<pb:KR1i0009_WYG_039-23a>¶
+<pb:KR1i0009_WYG_039-23b>¶
+<pb:KR1i0009_WYG_039-24a>¶
+<pb:KR1i0009_WYG_039-24b>¶
+<pb:KR1i0009_WYG_039-25a>¶
+<pb:KR1i0009_WYG_039-25b>¶
+<pb:KR1i0009_WYG_039-26a>¶
+<pb:KR1i0009_WYG_039-26b>¶
+<pb:KR1i0009_WYG_039-27a>¶
+<pb:KR1i0009_WYG_039-27b>¶
+<pb:KR1i0009_WYG_039-28a>¶
+<pb:KR1i0009_WYG_039-28b>¶
+<pb:KR1i0009_WYG_039-29a>¶
+<pb:KR1i0009_WYG_039-29b>¶
+<pb:KR1i0009_WYG_039-30a>¶
+<pb:KR1i0009_WYG_039-30b>¶
+<pb:KR1i0009_WYG_039-31a>¶
+<pb:KR1i0009_WYG_039-31b>¶
+<pb:KR1i0009_WYG_039-32a>¶
+<pb:KR1i0009_WYG_039-32b>¶
+<pb:KR1i0009_WYG_039-33a>¶
+<pb:KR1i0009_WYG_039-33b>¶
+<pb:KR1i0009_WYG_039-34a>¶
+<pb:KR1i0009_WYG_039-34b>¶
+<pb:KR1i0009_WYG_039-35a>¶
+<pb:KR1i0009_WYG_039-35b>¶
+<pb:KR1i0009_WYG_039-36a>¶
+<pb:KR1i0009_WYG_039-36b>¶
+<pb:KR1i0009_WYG_039-37a>¶
+<pb:KR1i0009_WYG_039-37b>¶
+<pb:KR1i0009_WYG_039-38a>¶
+<pb:KR1i0009_WYG_039-38b>¶
+<pb:KR1i0009_WYG_039-39a>¶
+<pb:KR1i0009_WYG_039-39b>¶
+<pb:KR1i0009_WYG_039-40a>¶
+<pb:KR1i0009_WYG_039-40b>¶
+<pb:KR1i0009_WYG_039-41a>¶
+<pb:KR1i0009_WYG_039-41b>¶
+<pb:KR1i0009_WYG_039-42a>¶
+<pb:KR1i0009_WYG_039-42b>¶
+<pb:KR1i0009_WYG_039-43a>¶
+<pb:KR1i0009_WYG_039-43b>¶
+<pb:KR1i0009_WYG_039-44a>¶
+<pb:KR1i0009_WYG_039-44b>¶
+<pb:KR1i0009_WYG_039-45a>¶
+<pb:KR1i0009_WYG_039-45b>¶
+<pb:KR1i0009_WYG_039-46a>¶
+<pb:KR1i0009_WYG_039-46b>¶
+<pb:KR1i0009_WYG_039-47a>¶
+<pb:KR1i0009_WYG_039-47b>¶
+<pb:KR1i0009_WYG_039-48a>¶
+<pb:KR1i0009_WYG_039-48b>¶
+¶
+<pb:KR1i0009_WYG_039-49a>¶
+　　周禮樂師掌教小舞劉濓謂小舞者或一二佾或一¶
+二人今擬初學舞者二佾可也干戚羽籥通皆黑漆¶
+是為士庶之器¶
+¶
+¶
+¶
+¶
+¶
+<pb:KR1i0009_WYG_039-49b>¶
+¶
+¶
+¶
+¶
+¶
+¶
+¶
+¶
+　　樂律全書卷三十八¶
+¶

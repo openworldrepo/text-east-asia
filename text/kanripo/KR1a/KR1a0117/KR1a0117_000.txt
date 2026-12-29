@@ -1,0 +1,5 @@
+# -*- mode: mandoku-view; -*-
+#+TITLE: 御纂周易折中
+#+DATE: 2015-08-24 21:58:33.637836
+#+PROPERTY: ID KR1a0117
+#+PROPERTY: BASEEDITION WYG    

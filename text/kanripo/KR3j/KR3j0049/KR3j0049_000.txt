@@ -1,0 +1,10 @@
+# -*- mode: mandoku-view -*-
+#+TITLE: 古今攷
+#+DATE: 2019-03-29 21:30:34.510713
+#+PROPERTY: ID KR3j0049
+#+PROPERTY: BASEEDITION WYG
+#+PROPERTY: WITNESS master    
+#+PROPERTY: JUAN 0
+<pb:KR3j0049_WYG_000-1a>¶
+# page missing¶
+¶

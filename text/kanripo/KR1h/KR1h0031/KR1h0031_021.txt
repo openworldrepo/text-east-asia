@@ -1,0 +1,40 @@
+# -*- mode: mandoku-view; -*-
+#+TITLE: 四書集義精要
+#+DATE: 2016-04-12 14:00:56.722262
+#+PROPERTY: ID KR1h0031
+#+PROPERTY: BASEEDITION WYG
+#+PROPERTY: WITNESS master    
+#+PROPERTY: JUAN 21
+<pb:KR1h0031_WYG_021-1a>¶
+　　欽定四庫全書¶
+¶
+　　四書集義精要卷二十一　　元　劉因　撰¶
+¶
+　　(闕)¶
+¶
+¶
+¶
+¶
+¶
+<pb:KR1h0031_WYG_021-1b>¶
+¶
+¶
+¶
+¶
+¶
+¶
+¶
+¶
+¶
+¶
+¶
+¶
+¶
+¶
+¶
+¶
+¶
+¶
+¶
+¶
+¶

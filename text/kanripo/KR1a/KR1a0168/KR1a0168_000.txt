@@ -1,0 +1,5 @@
+# -*- mode: mandoku-view; -*-
+#+TITLE: 易緯乾元序制記
+#+DATE: 2015-08-24 22:01:19.815069
+#+PROPERTY: ID KR1a0168
+#+PROPERTY: BASEEDITION WYG    

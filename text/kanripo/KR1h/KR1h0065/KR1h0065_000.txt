@@ -1,0 +1,8 @@
+# -*- mode: mandoku-view -*-
+#+TITLE: 此木軒四書說
+#+DATE: 2018-03-30 14:14:59.570044
+#+PROPERTY: ID KR1h0065
+#+PROPERTY: BASEEDITION WYG
+#+PROPERTY: WITNESS master    
+#+PROPERTY: JUAN 0
+<pb:KR1h0065_WYG_000-1a>¶

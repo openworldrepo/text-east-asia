@@ -1,0 +1,5 @@
+# -*- mode: mandoku-view; -*-
+#+TITLE: 易緯稽覽圖
+#+DATE: 2015-08-24 22:01:10.702740
+#+PROPERTY: ID KR1a0164
+#+PROPERTY: BASEEDITION WYG    

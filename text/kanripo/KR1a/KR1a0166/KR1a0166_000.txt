@@ -1,0 +1,5 @@
+# -*- mode: mandoku-view; -*-
+#+TITLE: 周易乾鑿度
+#+DATE: 2015-08-24 22:01:15.270425
+#+PROPERTY: ID KR1a0166
+#+PROPERTY: BASEEDITION WYG    

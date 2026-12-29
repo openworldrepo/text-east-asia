@@ -1,0 +1,12 @@
+# -*- mode: mandoku-view; -*-
+#+TITLE: 周易傳義大全
+#+DATE: 2015-08-24 21:57:20.155809
+#+PROPERTY: ID KR1a0091
+#+PROPERTY: BASEEDITION WYG    
+#+PROPERTY: JUAN 周易傳義大全
+<pb:KR1a0091_WYG_003-1a>¶
+欽定四庫全書¶
+　周易傳義大全　　　　明　胡廣等　撰¶
+　　易五贊¶
+　　筮儀¶
+　　綱領¶
