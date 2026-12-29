@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# Archived files are stored byte for byte so their checksums stay valid
+text/** -text
+media/** -text

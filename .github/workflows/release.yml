@@ -1,0 +1,54 @@
+name: Release
+run-name: "${{ github.ref_name }}: texts of East Asia"
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+concurrency: release
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      # The texts are large, so only what the release needs is checked out.
+      - uses: actions/checkout@v6
+        with:
+          path: texts
+          filter: blob:none
+          sparse-checkout: .github
+      - name: Check that the tag matches VERSION
+        run: |
+          test "$GITHUB_REF_NAME" = "v$(cat texts/VERSION)"
+          echo "CATALOG=v$(cat texts/CATALOG_VERSION)" >> "$GITHUB_ENV"
+      - uses: actions/checkout@v6
+        with:
+          repository: openworldrepo/openworldrepo
+          ref: ${{ env.CATALOG }}
+          path: catalog
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout: |
+            catalog
+            .github
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Copy new texts from their archives into the repository
+        run: python catalog/.github/scripts/catalog.py store
+        env:
+          STORE_REPOSITORY: ${{ github.repository }}
+          STORE_ROOT: ${{ github.workspace }}/texts
+      - name: Publish the release
+        run: >
+          gh release create "$GITHUB_REF_NAME"
+          --repo "$GITHUB_REPOSITORY"
+          --title "$GITHUB_REF_NAME: texts of East Asia"
+          --notes "The texts of East Asia in catalog $CATALOG of Open World Repo."
+          --verify-tag
