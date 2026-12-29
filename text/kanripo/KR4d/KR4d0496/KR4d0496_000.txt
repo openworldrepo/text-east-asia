@@ -1,0 +1,26 @@
+# -*- mode: mandoku-view; -*-
+#+TITLE: 范德機詩集
+#+DATE: 2015-09-11 16:24:34.800811
+#+PROPERTY: ID KR4d0496
+#+PROPERTY: BASEEDITION SBCK    
+#+PROPERTY: WITNESS SBCK
+#+PROPERTY: JUAN 0
+#+PROPERTY: FILE SB04n0485-000范德機詩集-纲目.
+<pb:KR4d0496_SBCK_000-1a>¶
+范徳機詩集綱目¶
+　　　卷之一¶
+　　　卷之二¶
+　　　　　　五言古體¶
+　　　卷之三¶
+　　　　　　五言絶句　五言律詩¶
+　　　卷之四¶
+　　　卷之五¶
+<pb:KR4d0496_SBCK_000-1b>¶
+　　　　　七言古體¶
+　　卷之六¶
+　　　　　七言絶句¶
+　　卷之七¶
+　　　　　七言律詩¶
+　　　　　至　元　庚　辰　良　月¶
+　　　　　　益　友　書　堂　新　刋¶
+綱目畢¶

@@ -1,0 +1,30 @@
+# -*- mode: mandoku-view -*-
+#+TITLE: 欽定四書文
+#+DATE: 2020-03-31 11:42:36.897773
+#+PROPERTY: ID KR4h0150
+#+PROPERTY: BASEEDITION WYG
+#+PROPERTY: WITNESS master    
+#+PROPERTY: JUAN 1
+<pb:KR4h0150_WYG_001-1a>¶
+　　欽定四庫全書¶
+¶
+　　欽定化治四書文巻一目録¶
+¶
+　　大學¶
+¶
+　　君子賢其賢而親其親(二句)　　　李時勉(程)¶
+¶
+　　身有所忿懥(八句)　　　　　　　薛　瑄¶
+¶
+¶
+¶
+<pb:KR4h0150_WYG_001-1b>¶
+¶
+¶
+¶
+¶
+¶
+¶
+¶
+¶
+¶

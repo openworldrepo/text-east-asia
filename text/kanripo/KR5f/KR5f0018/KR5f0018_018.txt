@@ -1,0 +1,21 @@
+# -*- mode: mandoku-view; -*-
+#+DATE: 2015-08-29 02:19:09.776797
+#+TITLE: 淮南鴻烈解
+#+PROPERTY: DZID  DZ1184
+#+PROPERTY: SOURCE  正統道藏，三家本，1988，28—1 二十八卷 太清部
+#+PROPERTY: BASEEDITION HFL
+#+PROPERTY: WITNESS HFL
+#+PROPERTY: LASTPB <pb:KR5f0018_SJB_018-280087c>
+#+PROPERTY: JUAN 18
+#+PROPERTY: ID KR5f0018
+<pb:KR5f0018_HFL_018-001a>¶
+淮南鴻烈解卷之十七¶
+¶
+¶
+¶
+¶
+¶
+¶
+¶
+¶
+¶

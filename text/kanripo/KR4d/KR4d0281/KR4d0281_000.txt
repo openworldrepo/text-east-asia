@@ -1,0 +1,7 @@
+# -*- mode: mandoku-view -*-
+#+TITLE: 燭湖集
+#+DATE: 2020-03-31 11:34:27.137029
+#+PROPERTY: ID KR4d0281
+#+PROPERTY: BASEEDITION WYG
+#+PROPERTY: WITNESS master    
+#+PROPERTY: JUAN 0

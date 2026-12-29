@@ -1,0 +1,50 @@
+# -*- mode: mandoku-view -*-
+#+TITLE: 南陽集
+#+DATE: 2020-03-31 11:34:07.675711
+#+PROPERTY: ID KR4d0066
+#+PROPERTY: BASEEDITION WYG
+#+PROPERTY: WITNESS master    
+#+PROPERTY: JUAN 20
+<pb:KR4d0066_WYG_020-1a>¶
+　　欽定四庫全書¶
+¶
+　　南陽集巻二十¶
+¶
+　　宋　韓維　撰¶
+¶
+　　王邸記室¶
+¶
+　　賀兩府轉官狀¶
+¶
+　　(缺)¶
+¶
+¶
+<pb:KR4d0066_WYG_020-1b>¶
+¶
+¶
+¶
+¶
+¶
+¶
+¶
+¶
+<pb:KR4d0066_WYG_020-2a>¶
+¶
+¶
+¶
+¶
+¶
+¶
+¶
+¶
+<pb:KR4d0066_WYG_020-2b>¶
+¶
+¶
+¶
+¶
+¶
+¶
+¶
+¶
+　　南陽集巻二十¶
+¶

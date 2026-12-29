@@ -1,0 +1,7 @@
+# -*- mode: mandoku-view; -*-
+#+DATE: 2015-08-29 02:09:29.524354
+#+TITLE: 洞玄金玉集
+#+PROPERTY: DZID  DZ1149
+#+PROPERTY: SOURCE  正統道藏，三家本，1988，25—559 十卷 太平部
+#+PROPERTY: BASEEDITION HFL
+#+PROPERTY: WITNESS HFL

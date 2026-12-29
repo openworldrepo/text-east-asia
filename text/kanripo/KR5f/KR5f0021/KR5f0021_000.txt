@@ -1,0 +1,7 @@
+# -*- mode: mandoku-view; -*-
+#+DATE: 2015-08-29 02:24:46.716119
+#+TITLE: 抱樸子外篇
+#+PROPERTY: DZID  DZ1187
+#+PROPERTY: SOURCE  正統道藏，三家本，1988，28—252 五十卷 太清部
+#+PROPERTY: BASEEDITION HFL
+#+PROPERTY: WITNESS HFL
