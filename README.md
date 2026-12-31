@@ -27,6 +27,8 @@ cd text-east-asia
 git sparse-checkout set text/kanripo/KR2k/KR2k0025
 ```
 
+There is a full copy of this repository on [Hugging Face](https://huggingface.co/datasets/openworldrepo/text-east-asia).
+
 ## How the texts get here
 
 A release reads the catalog of the version in `CATALOG_VERSION`, copies every text that is not here yet from its archive, and checks its size and SHA-256 against the catalog. A text never changes under its name.
